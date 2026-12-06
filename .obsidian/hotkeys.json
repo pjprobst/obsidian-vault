@@ -1,0 +1,9 @@
+{
+  "file-explorer:new-file": [],
+  "typst-new-note-button:create-typst-file": [
+    {
+      "modifiers": ["Mod"],
+      "key": "N"
+    }
+  ]
+}

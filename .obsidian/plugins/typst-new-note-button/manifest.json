@@ -1,0 +1,9 @@
+{
+  "id": "typst-new-note-button",
+  "name": "Typst New Note Button",
+  "version": "1.1.0",
+  "minAppVersion": "1.13.1",
+  "description": "Makes the File Explorer's New note button create Typst files and adds a command that can be bound to a hotkey.",
+  "author": "Local vault plugin",
+  "isDesktopOnly": true
+}
