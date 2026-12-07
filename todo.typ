@@ -14,17 +14,18 @@
 
 #let tasks = (
   ("1501 Project 5", false),
-  ("AirBnB OA", false),
+  ("AirBnB OA", true),
   ("Prep for Palantir technical interview", false),
   ("Study for Philosophy of Logic final exam", false),
   ("Study for 1501 final exam", false),
   ("Write reflection for CHIN 0085 Oral Histroy Interview", false),
-  ("Complete CHIN 0085 CampusKnot questions", false),
+  ("Complete CHIN 0085 CampusKnot questions", true),
   ("ENGCMP 0600 Proposal", true),
   ("ENGCMP 0600 Website", false),
   ("ENGCMP 0600 Usability Study", false),
-  ("Respond to Sentry", false),
-  ("Respond to Clair", false)
+  ("Respond to Sentry", true),
+  ("Respond to Clair", true),
+  ("Email AWS", false)
 )
 
 = TODO:
